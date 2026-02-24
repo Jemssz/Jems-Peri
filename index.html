@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>JEM'S PERI — Elite Gaming Peripherals</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root{
+  --black:#0D0D0D;
+  --dark:#161616;
+  --red:#C1121F;
+  --red-light:#E63946;
+  --gray:#999;
+  --white:#F5F5F5;
+}
+
+body{
+  font-family:'Jost',sans-serif;
+  background:var(--black);
+  color:var(--white);
+  overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+  position:fixed;
+  top:0;left:0;right:0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1.4rem 4rem;
+  background:rgba(13,13,13,0.95);
+  backdrop-filter:blur(10px);
+  z-index:100;
+}
+
+.logo{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.8rem;
+  letter-spacing:0.2em;
+  text-decoration:none;
+  color:var(--white);
+}
+.logo span{color:var(--red);}
+
+nav{
+  display:flex;
+  gap:2rem;
+}
+
+nav a{
+  text-decoration:none;
+  color:var(--gray);
+  font-size:0.75rem;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  transition:0.3s;
+}
+nav a:hover{color:var(--red-light);}
+
+.nav-cta{
+  background:var(--red);
+  padding:0.6rem 1.5rem;
+  color:#fff !important;
+}
+.nav-cta:hover{background:var(--red-light);}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  padding-top:100px;
+}
+
+.hero-left{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:4rem 6rem;
+}
+
+.hero h1{
+  font-family:'Cormorant Garamond',serif;
+  font-size:4rem;
+  font-weight:300;
+}
+.hero h1 em{color:var(--red);font-style:italic;}
+
+.hero p{
+  margin:1.5rem 0 2rem;
+  color:var(--gray);
+  max-width:450px;
+}
+
+.btn-primary{
+  background:var(--red);
+  color:#fff;
+  padding:1rem 2rem;
+  text-decoration:none;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  font-size:0.7rem;
+  display:inline-block;
+  transition:0.3s;
+}
+.btn-primary:hover{background:var(--red-light);}
+
+.hero-right img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  filter:brightness(0.6) contrast(1.1);
+}
+
+/* PRODUCTS */
+.products{
+  padding:6rem 4rem;
+}
+
+.section-header{
+  text-align:center;
+  margin-bottom:3rem;
+}
+.section-header h2{
+  font-family:'Cormorant Garamond',serif;
+  font-size:2.8rem;
+}
+.section-header h2 em{color:var(--red);}
+
+.products-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:2rem;
+}
+
+.product-card{
+  background:var(--dark);
+  transition:0.3s;
+}
+.product-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 0 25px rgba(193,18,31,0.4);
+}
+
+.product-img{
+  aspect-ratio:1/1;
+  overflow:hidden;
+}
+.product-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.product-info{
+  padding:1.5rem;
+}
+.product-info h3{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.3rem;
+}
+.product-price{
+  margin:0.8rem 0;
+  color:var(--red-light);
+  font-size:1rem;
+}
+
+.add-btn{
+  display:block;
+  text-align:center;
+  background:var(--red);
+  padding:0.7rem;
+  text-transform:uppercase;
+  font-size:0.65rem;
+  letter-spacing:0.2em;
+  cursor:pointer;
+}
+.add-btn:hover{background:var(--red-light);}
+
+/* FOOTER */
+footer{
+  background:#111;
+  padding:4rem;
+  text-align:center;
+}
+footer p{
+  color:var(--gray);
+  font-size:0.85rem;
+  margin-bottom:0.5rem;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;}
+  .hero-left{padding:3rem 2rem;}
+  .products-grid{grid-template-columns:repeat(2,1fr);}
+}
+
+@media(max-width:600px){
+  .products-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="#" class="logo">JEM'S <span>PERI</span></a>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+    <a href="#products" class="nav-cta">Shop Now</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-left">
+    <h1>Dominate the <em>Game</em></h1>
+    <p>Premium red & black gaming peripherals designed for competitive performance and immersive gameplay.</p>
+    <a href="#products" class="btn-primary">Explore Gear</a>
+  </div>
+  <div class="hero-right">
+    <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=900&q=80" alt="Gaming Setup">
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="section-header">
+    <h2>Featured <em>Peripherals</em></h2>
+  </div>
+
+  <div class="products-grid">
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="https://resource.logitechg.com/w_1440,h_810,ar_16:9,c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/non-braid/hyjal-g502-hero/2025/g502-hero-mouse-intro.png" alt="Gaming Mouse">
+      </div>
+      <div class="product-info">
+        <h3>RGB Gaming Mouse</h3>
+        <div class="product-price">₱2,499</div>
+        <div class="add-btn">Add to Cart</div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="https://www.redragonzone.com/fs/show/1765968261435259.png" alt="Mechanical Keyboard">
+      </div>
+      <div class="product-info">
+        <h3>Mechanical Keyboard</h3>
+        <div class="product-price">₱4,899</div>
+        <div class="add-btn">Add to Cart</div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="https://images.ctfassets.net/w5r1fvmogo3f/4B9AXPPltuC3ERCvCHCAja/b73cd357e54dc34900821c5b256ebe88/arctis_nova_elite_sage_gold_pdp_img_buy_01.png?fm=webp&q=90&fit=scale&w=1200" alt="Pro Gaming Headset">
+      </div>
+      <div class="product-info">
+        <h3>Pro Gaming Headset</h3>
+        <div class="product-price">₱3,999</div>
+        <div class="add-btn">Add to Cart</div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1629429407759-01cd3d7cfb38?w=800&q=80" alt="Extended RGB Mousepad">
+      </div>
+      <div class="product-info">
+        <h3>Extended RGB Mousepad</h3>
+        <div class="product-price">₱1,499</div>
+        <div class="add-btn">Add to Cart</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer id="contact">
+  <p>📧 jericssondanganan456@gmail.com</p>
+  <p>📞 09916373271</p>
+  <p>© 2026 JEM'S PERI — All Rights Reserved</p>
+</footer>
+<p>
+  <a href="#" style="color:#999;">Facebook</a> |
+  <a href="#" style="color:#999;">Instagram</a> |
+  <a href="#" style="color:#999;">Twitter</a>
+</p>
+
+<p>
+  <a href="#" style="color:#999;">Terms & Conditions</a> |
+  <a href="#" style="color:#999;">Privacy Policy</a>
+</p>
+
+</body>
+</html>
